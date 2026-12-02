@@ -1,0 +1,477 @@
+[
+  {
+    "certificateReference": "DE-ÖKO-007.276-0045007.2026.001",
+    "certificateId": 3008334,
+    "status": "Issued",
+    "statusId": "ISSUED",
+    "operatorName": "Naturata AG",
+    "legalForm": "AG",
+    "operatorIdentifier": "276-0045007",
+    "groupOfOperators": false,
+    "street": "Am alten Kraftwerk 6",
+    "postcode": "71672",
+    "city": "Marbach am Neckar",
+    "region": "Baden-Württemberg",
+    "regionCode": "DE-BW",
+    "countryCode": "DE",
+    "country": "Germany",
+    "addressConfidential": false,
+    "activities": [
+      "Distribution/Placing on the market",
+      "Export",
+      "Import",
+      "Preparation"
+    ],
+    "productCategories": [
+      {
+        "code": "(a)",
+        "label": "Unprocessed plants and plant products, including seeds and other plant reproductive material"
+      },
+      {
+        "code": "(d)",
+        "label": "Processed agricultural products, including aquaculture products, for use as food"
+      }
+    ],
+    "products": [],
+    "issuedOn": "2026-11-10",
+    "expiresOn": "2028-01-31",
+    "lastUpdatedOn": "2026-11-10",
+    "controlBodyCode": "DE-ÖKO-007",
+    "controlBodyName": "Prüfgesellschaft ökologischer Landbau mbH",
+    "controlBodyCountry": "DE",
+    "certificatePdfUrl": "https://webgate.ec.europa.eu/tracesnt/directory/publication/organic-operator/DE-%C3%96KO-007.276-0045007.2026.001.pdf",
+    "signedPdfUrl": "https://webgate.ec.europa.eu/tracesnt/directory/publication/organic-operator/digitally-signed/DE-%C3%96KO-007.276-0045007.2026.001.pdf",
+    "searchTerm": "coffee",
+    "scrapedAt": "2026-11-10T18:41:18.451Z"
+  },
+  {
+    "certificateReference": "FR-BIO-01.250-0001957.2026.027",
+    "certificateId": 3007918,
+    "status": "Issued",
+    "statusId": "ISSUED",
+    "operatorName": "SA ROBERTET",
+    "legalForm": "SA",
+    "operatorIdentifier": "250-0001957",
+    "groupOfOperators": false,
+    "street": "37 AVENUE SIDI BRAHIM",
+    "postcode": "06130",
+    "city": "Grasse",
+    "region": "Metropolitan France",
+    "regionCode": null,
+    "countryCode": "FR",
+    "country": "France",
+    "addressConfidential": false,
+    "activities": [
+      "Distribution/Placing on the market",
+      "Import",
+      "Preparation"
+    ],
+    "productCategories": [
+      {
+        "code": "(a)",
+        "label": "Unprocessed plants and plant products, including seeds and other plant reproductive material"
+      },
+      {
+        "code": "(d)",
+        "label": "Processed agricultural products, including aquaculture products, for use as food"
+      },
+      {
+        "code": "(g)",
+        "label": "Other products listed in Annex I to Regulation (EU) 2018/848 or not covered by the previous categories"
+      }
+    ],
+    "products": [],
+    "issuedOn": "2026-11-10",
+    "expiresOn": "2027-03-31",
+    "lastUpdatedOn": "2026-11-10",
+    "controlBodyCode": "FR-BIO-01",
+    "controlBodyName": "ECOCERT FRANCE",
+    "controlBodyCountry": "FR",
+    "certificatePdfUrl": "https://webgate.ec.europa.eu/tracesnt/directory/publication/organic-operator/FR-BIO-01.250-0001957.2026.027.pdf",
+    "signedPdfUrl": "https://webgate.ec.europa.eu/tracesnt/directory/publication/organic-operator/digitally-signed/FR-BIO-01.250-0001957.2026.027.pdf",
+    "searchTerm": "coffee",
+    "scrapedAt": "2026-11-10T18:41:18.457Z"
+  },
+  {
+    "certificateReference": "FR-BIO-01.250-0006710.2026.010",
+    "certificateId": 3006859,
+    "status": "Issued",
+    "statusId": "ISSUED",
+    "operatorName": "SAS HUILERIE EMILE NOEL",
+    "legalForm": "SAS",
+    "operatorIdentifier": "250-0006710",
+    "groupOfOperators": false,
+    "street": "Chemin des Oliviers BP 31099",
+    "postcode": "30130",
+    "city": "Pont-Saint-Esprit",
+    "region": "Metropolitan France",
+    "regionCode": null,
+    "countryCode": "FR",
+    "country": "France",
+    "addressConfidential": false,
+    "activities": [
+      "Distribution/Placing on the market",
+      "Export",
+      "Import",
+      "Preparation"
+    ],
+    "productCategories": [
+      {
+        "code": "(a)",
+        "label": "Unprocessed plants and plant products, including seeds and other plant reproductive material"
+      },
+      {
+        "code": "(d)",
+        "label": "Processed agricultural products, including aquaculture products, for use as food"
+      },
+      {
+        "code": "(e)",
+        "label": "Feed"
+      }
+    ],
+    "products": [],
+    "issuedOn": "2026-11-10",
+    "expiresOn": "2028-03-31",
+    "lastUpdatedOn": "2026-11-10",
+    "controlBodyCode": "FR-BIO-01",
+    "controlBodyName": "ECOCERT FRANCE",
+    "controlBodyCountry": "FR",
+    "certificatePdfUrl": "https://webgate.ec.europa.eu/tracesnt/directory/publication/organic-operator/FR-BIO-01.250-0006710.2026.010.pdf",
+    "signedPdfUrl": "https://webgate.ec.europa.eu/tracesnt/directory/publication/organic-operator/digitally-signed/FR-BIO-01.250-0006710.2026.010.pdf",
+    "searchTerm": "coffee",
+    "scrapedAt": "2026-11-10T18:41:18.459Z"
+  },
+  {
+    "certificateReference": "ES-ECO-019-CT.724-0008566.2026.002",
+    "certificateId": 3004354,
+    "status": "Issued",
+    "statusId": "ISSUED",
+    "operatorName": "CAFES BATALLA 2000, SL",
+    "legalForm": "SL",
+    "operatorIdentifier": "724-0008566",
+    "groupOfOperators": false,
+    "street": "POL.IND.CAMI ELS FRARES, C/ C, 69",
+    "postcode": "25191",
+    "city": "Lleida",
+    "region": "Catalonia",
+    "regionCode": "ES-CT",
+    "countryCode": "ES",
+    "country": "Spain",
+    "addressConfidential": false,
+    "activities": [
+      "Distribution/Placing on the market",
+      "Import",
+      "Preparation",
+      "Storing"
+    ],
+    "productCategories": [
+      {
+        "code": "(d)",
+        "label": "Processed agricultural products, including aquaculture products, for use as food"
+      }
+    ],
+    "products": [],
+    "issuedOn": "2026-11-09",
+    "expiresOn": "2028-06-30",
+    "lastUpdatedOn": "2026-11-09",
+    "controlBodyCode": "ES-ECO-019-CT",
+    "controlBodyName": "CONSEJO CATALÁN DE LA PRODUCCIÓN AGRARIA ECOLÓGICA CONSELL CATALÀ DE LA PRODUCCIÓ AGRÀRIA ECOLÒGICA",
+    "controlBodyCountry": "ES",
+    "certificatePdfUrl": "https://webgate.ec.europa.eu/tracesnt/directory/publication/organic-operator/ES-ECO-019-CT.724-0008566.2026.002.pdf",
+    "signedPdfUrl": "https://webgate.ec.europa.eu/tracesnt/directory/publication/organic-operator/digitally-signed/ES-ECO-019-CT.724-0008566.2026.002.pdf",
+    "searchTerm": "coffee",
+    "scrapedAt": "2026-11-10T18:41:18.461Z"
+  },
+  {
+    "certificateReference": "FR-BIO-01.250-0000851.2026.011",
+    "certificateId": 3003091,
+    "status": "Issued",
+    "statusId": "ISSUED",
+    "operatorName": "SAS PROVA",
+    "legalForm": "SAS",
+    "operatorIdentifier": "250-0000851",
+    "groupOfOperators": false,
+    "street": "46, rue Colmet Lepinay",
+    "postcode": "93100",
+    "city": "Montreuil",
+    "region": "Metropolitan France",
+    "regionCode": null,
+    "countryCode": "FR",
+    "country": "France",
+    "addressConfidential": false,
+    "activities": [
+      "Import",
+      "Preparation"
+    ],
+    "productCategories": [
+      {
+        "code": "(a)",
+        "label": "Unprocessed plants and plant products, including seeds and other plant reproductive material"
+      },
+      {
+        "code": "(d)",
+        "label": "Processed agricultural products, including aquaculture products, for use as food"
+      }
+    ],
+    "products": [],
+    "issuedOn": "2026-11-09",
+    "expiresOn": "2028-03-31",
+    "lastUpdatedOn": "2026-11-09",
+    "controlBodyCode": "FR-BIO-01",
+    "controlBodyName": "ECOCERT FRANCE",
+    "controlBodyCountry": "FR",
+    "certificatePdfUrl": "https://webgate.ec.europa.eu/tracesnt/directory/publication/organic-operator/FR-BIO-01.250-0000851.2026.011.pdf",
+    "signedPdfUrl": "https://webgate.ec.europa.eu/tracesnt/directory/publication/organic-operator/digitally-signed/FR-BIO-01.250-0000851.2026.011.pdf",
+    "searchTerm": "coffee",
+    "scrapedAt": "2026-11-10T18:41:18.462Z"
+  },
+  {
+    "certificateReference": "NL-BIO-01.528-0006985.2026.055",
+    "certificateId": 3002217,
+    "status": "Issued",
+    "statusId": "ISSUED",
+    "operatorName": "Udea B.V. / Ekoplaza | Proef / Healthy Planet / Biovers / Your Organic Nature/ Puur NL/Ekoland",
+    "legalForm": "BV",
+    "operatorIdentifier": "528-0006985",
+    "groupOfOperators": false,
+    "street": "Kempkens 1000",
+    "postcode": "5465",
+    "city": "Veghel",
+    "region": "Netherlands",
+    "regionCode": null,
+    "countryCode": "NL",
+    "country": "Netherlands",
+    "addressConfidential": false,
+    "activities": [
+      "Distribution/Placing on the market",
+      "Import",
+      "Preparation",
+      "Storing"
+    ],
+    "productCategories": [
+      {
+        "code": "(a)",
+        "label": "Unprocessed plants and plant products, including seeds and other plant reproductive material"
+      },
+      {
+        "code": "(b)",
+        "label": "Livestock and unprocessed livestock products"
+      },
+      {
+        "code": "(c)",
+        "label": "Algae and unprocessed aquaculture products"
+      },
+      {
+        "code": "(d)",
+        "label": "Processed agricultural products, including aquaculture products, for use as food"
+      },
+      {
+        "code": "(e)",
+        "label": "Feed"
+      },
+      {
+        "code": "(f)",
+        "label": "Wine"
+      }
+    ],
+    "products": [],
+    "issuedOn": "2026-11-07",
+    "expiresOn": "2027-01-01",
+    "lastUpdatedOn": "2026-11-07",
+    "controlBodyCode": "NL-BIO-01",
+    "controlBodyName": "Stichting Skal Biocontrole",
+    "controlBodyCountry": "NL",
+    "certificatePdfUrl": "https://webgate.ec.europa.eu/tracesnt/directory/publication/organic-operator/NL-BIO-01.528-0006985.2026.055.pdf",
+    "signedPdfUrl": "https://webgate.ec.europa.eu/tracesnt/directory/publication/organic-operator/digitally-signed/NL-BIO-01.528-0006985.2026.055.pdf",
+    "searchTerm": "coffee",
+    "scrapedAt": "2026-11-10T18:41:18.464Z"
+  },
+  {
+    "certificateReference": "NL-BIO-01.528-0006986.2026.018",
+    "certificateId": 3002201,
+    "status": "Issued",
+    "statusId": "ISSUED",
+    "operatorName": "Simon Lévelt Koffie- en Theehandel B.V. | De Ster koffie en thee",
+    "legalForm": "BV",
+    "operatorIdentifier": "528-0006986",
+    "groupOfOperators": false,
+    "street": "A. Hofmanweg 3",
+    "postcode": "2031",
+    "city": "Haarlem",
+    "region": null,
+    "regionCode": null,
+    "countryCode": "NL",
+    "country": "Netherlands",
+    "addressConfidential": false,
+    "activities": [
+      "Distribution/Placing on the market",
+      "Import",
+      "Preparation"
+    ],
+    "productCategories": [
+      {
+        "code": "(a)",
+        "label": "Unprocessed plants and plant products, including seeds and other plant reproductive material"
+      },
+      {
+        "code": "(b)",
+        "label": "Livestock and unprocessed livestock products"
+      },
+      {
+        "code": "(c)",
+        "label": "Algae and unprocessed aquaculture products"
+      },
+      {
+        "code": "(d)",
+        "label": "Processed agricultural products, including aquaculture products, for use as food"
+      },
+      {
+        "code": "(e)",
+        "label": "Feed"
+      },
+      {
+        "code": "(f)",
+        "label": "Wine"
+      }
+    ],
+    "products": [],
+    "issuedOn": "2026-11-07",
+    "expiresOn": "2027-01-01",
+    "lastUpdatedOn": "2026-11-07",
+    "controlBodyCode": "NL-BIO-01",
+    "controlBodyName": "Stichting Skal Biocontrole",
+    "controlBodyCountry": "NL",
+    "certificatePdfUrl": "https://webgate.ec.europa.eu/tracesnt/directory/publication/organic-operator/NL-BIO-01.528-0006986.2026.018.pdf",
+    "signedPdfUrl": "https://webgate.ec.europa.eu/tracesnt/directory/publication/organic-operator/digitally-signed/NL-BIO-01.528-0006986.2026.018.pdf",
+    "searchTerm": "coffee",
+    "scrapedAt": "2026-11-10T18:41:18.467Z"
+  },
+  {
+    "certificateReference": "IT-BIO-009.380-0001912.2026.018",
+    "certificateId": 3001983,
+    "status": "Issued",
+    "statusId": "ISSUED",
+    "operatorName": "NEW FLAVOURS SRL",
+    "legalForm": "SRL",
+    "operatorIdentifier": "380-0001912",
+    "groupOfOperators": false,
+    "street": "VIA DELL'ARTIGIANATO 7",
+    "postcode": "06010",
+    "city": "Monte Santa Maria Tiberina",
+    "region": "Umbria",
+    "regionCode": "IT-55",
+    "countryCode": "IT",
+    "country": "Italy",
+    "addressConfidential": false,
+    "activities": [
+      "Export",
+      "Import",
+      "Preparation"
+    ],
+    "productCategories": [
+      {
+        "code": "(a)",
+        "label": "Unprocessed plants and plant products, including seeds and other plant reproductive material"
+      },
+      {
+        "code": "(d)",
+        "label": "Processed agricultural products, including aquaculture products, for use as food"
+      }
+    ],
+    "products": [],
+    "issuedOn": "2026-11-06",
+    "expiresOn": "2029-11-06",
+    "lastUpdatedOn": "2026-11-06",
+    "controlBodyCode": "IT-BIO-009",
+    "controlBodyName": "CCPB Srl",
+    "controlBodyCountry": "IT",
+    "certificatePdfUrl": "https://webgate.ec.europa.eu/tracesnt/directory/publication/organic-operator/IT-BIO-009.380-0001912.2026.018.pdf",
+    "signedPdfUrl": "https://webgate.ec.europa.eu/tracesnt/directory/publication/organic-operator/digitally-signed/IT-BIO-009.380-0001912.2026.018.pdf",
+    "searchTerm": "coffee",
+    "scrapedAt": "2026-11-10T18:41:18.468Z"
+  },
+  {
+    "certificateReference": "IT-BIO-007.380-0035992.2026.001",
+    "certificateId": 3001730,
+    "status": "Issued",
+    "statusId": "ISSUED",
+    "operatorName": "PADOVANA MACINAZIONE S.R.L.",
+    "legalForm": "SRL",
+    "operatorIdentifier": "380-0035992",
+    "groupOfOperators": false,
+    "street": "VIA SEVERI, 9",
+    "postcode": "35011",
+    "city": "Campodarsego",
+    "region": "Veneto",
+    "regionCode": "IT-34",
+    "countryCode": "IT",
+    "country": "Italy",
+    "addressConfidential": false,
+    "activities": [
+      "Distribution/Placing on the market",
+      "Import",
+      "Preparation",
+      "Storing"
+    ],
+    "productCategories": [
+      {
+        "code": "(d)",
+        "label": "Processed agricultural products, including aquaculture products, for use as food"
+      }
+    ],
+    "products": [],
+    "issuedOn": "2026-11-06",
+    "expiresOn": "2029-11-06",
+    "lastUpdatedOn": "2026-11-06",
+    "controlBodyCode": "IT-BIO-007",
+    "controlBodyName": "Bioagricert Srl",
+    "controlBodyCountry": "IT",
+    "certificatePdfUrl": "https://webgate.ec.europa.eu/tracesnt/directory/publication/organic-operator/IT-BIO-007.380-0035992.2026.001.pdf",
+    "signedPdfUrl": "https://webgate.ec.europa.eu/tracesnt/directory/publication/organic-operator/digitally-signed/IT-BIO-007.380-0035992.2026.001.pdf",
+    "searchTerm": "coffee",
+    "scrapedAt": "2026-11-10T18:41:18.470Z"
+  },
+  {
+    "certificateReference": "FR-BIO-01.250-0048376.2026.008",
+    "certificateId": 3000132,
+    "status": "Issued",
+    "statusId": "ISSUED",
+    "operatorName": "BJORG ET COMPAGNIE (BIO)",
+    "legalForm": "COMPAGNIE",
+    "operatorIdentifier": "250-0048376",
+    "groupOfOperators": false,
+    "street": "217, chemin du Grand Revoyet",
+    "postcode": "69230",
+    "city": "Saint-Genis-Laval",
+    "region": "Metropolitan France",
+    "regionCode": null,
+    "countryCode": "FR",
+    "country": "France",
+    "addressConfidential": false,
+    "activities": [
+      "Distribution/Placing on the market",
+      "Import"
+    ],
+    "productCategories": [
+      {
+        "code": "(a)",
+        "label": "Unprocessed plants and plant products, including seeds and other plant reproductive material"
+      },
+      {
+        "code": "(d)",
+        "label": "Processed agricultural products, including aquaculture products, for use as food"
+      }
+    ],
+    "products": [],
+    "issuedOn": "2026-11-06",
+    "expiresOn": "2028-03-31",
+    "lastUpdatedOn": "2026-11-06",
+    "controlBodyCode": "FR-BIO-01",
+    "controlBodyName": "ECOCERT FRANCE",
+    "controlBodyCountry": "FR",
+    "certificatePdfUrl": "https://webgate.ec.europa.eu/tracesnt/directory/publication/organic-operator/FR-BIO-01.250-0048376.2026.008.pdf",
+    "signedPdfUrl": "https://webgate.ec.europa.eu/tracesnt/directory/publication/organic-operator/digitally-signed/FR-BIO-01.250-0048376.2026.008.pdf",
+    "searchTerm": "coffee",
+    "scrapedAt": "2026-11-10T18:41:18.472Z"
+  }
+]
